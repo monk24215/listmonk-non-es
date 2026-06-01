@@ -1,5 +1,5 @@
 # Stage 1: Build the frontend and email builder
-FROM node:18-alpine AS frontend
+FROM node:20-alpine AS frontend
 
 WORKDIR /app
 
